@@ -1,2 +1,2 @@
 # delta-demo
-this is just for proctics
+this is just for proctics.
